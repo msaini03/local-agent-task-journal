@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+demo-workspace/
+demo-plan.json
+.task-journal.jsonl
+.env
+.env.*
+!.env.example
